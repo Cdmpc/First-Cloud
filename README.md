@@ -1,2 +1,2 @@
-# First-Cloud
-Repository for first Cloud project. Probably Linux + Git experiements
+# Web Application with AWS
+Repository for Web Application that will use AWS Services
